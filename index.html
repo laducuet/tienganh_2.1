@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌸 Ôn Thi Essay 13 Topics – Tiếng Anh Thương Mại 2.1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle floating sakura petals layer -->
+  <div class="petals-layer" aria-hidden="true" id="petalsLayer"></div>
+
+  <!-- Mobile Sidebar Overlay -->
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="app-shell">
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <!-- Cute Mascot Study Companion Card with User's Photo -->
+        <div class="mascot-card">
+          <div class="mascot-ribbon">🌸 Ôn Thi Essay 13 Topics</div>
+          <div class="mascot-photo-wrap">
+            <img src="assets/mascot.jpg" alt="Ảnh trang trí" class="mascot-photo" />
+            <span class="mascot-sparkle s1">✦</span>
+            <span class="mascot-sparkle s2">✿</span>
+          </div>
+          <div class="progress-block">
+            <div class="progress-label-row">
+              <span>Tiến độ 13 Topics</span>
+              <strong id="masteredCountText">0 / 13 đã thuộc</strong>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="masteredProgressBar" style="width: 0%"></div>
+            </div>
+            <div class="status-filter-row" id="statusFilterRow">
+              <button type="button" class="filter-pill active" data-filter="all">Tất cả (13)</button>
+              <button type="button" class="filter-pill" data-filter="review">Cần ôn</button>
+              <button type="button" class="filter-pill" data-filter="mastered">Đã thuộc</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Topic Search -->
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input
+            type="text"
+            id="topicSearchInput"
+            placeholder="Tìm nhanh topic, đề, từ khóa..."
+            autocomplete="off"
+          />
+          <button type="button" class="search-clear" id="topicSearchClear" title="Xóa tìm kiếm">✕</button>
+        </div>
+      </div>
+
+      <!-- Topic Navigation List (13 Topics in 3 Groups) -->
+      <nav class="topic-nav" id="topicNavList" aria-label="Danh sách 13 topics"></nav>
+    </aside>
+
+    <!-- MAIN CONTENT AREA -->
+    <div class="main-wrap">
+      <!-- Top Navigation Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Mở danh sách 13 topics">
+            ☰ <span>13 Topics</span>
+          </button>
+          <div class="brand-title">
+            <span class="brand-badge">🌸 Tiếng Anh Thương Mại 2.1</span>
+            <h1>Ôn Essay 13 Topics</h1>
+          </div>
+        </div>
+
+        <nav class="mode-tabs" id="modeTabs" role="tablist">
+          <button class="mode-tab active" data-tab="learn" role="tab" aria-selected="true">
+            <span class="tab-ic">📚</span><span>Học 13 Topics</span>
+          </button>
+          <button class="mode-tab" data-tab="write" role="tab" aria-selected="false">
+            <span class="tab-ic">✍️</span><span>Luyện Viết</span>
+          </button>
+          <button class="mode-tab" data-tab="drill" role="tab" aria-selected="false">
+            <span class="tab-ic">🧩</span><span>Ghép Luận Điểm</span>
+          </button>
+          <button class="mode-tab" data-tab="flashcards" role="tab" aria-selected="false">
+            <span class="tab-ic">🃏</span><span>Flashcard</span>
+          </button>
+          <button class="mode-tab" data-tab="summary" role="tab" aria-selected="false">
+            <span class="tab-ic">🎀</span><span>Tổng Hợp</span>
+          </button>
+        </nav>
+      </header>
+
+      <!-- Dynamic Main View Container -->
+      <main class="main-content" id="mainContent">
+        <!-- Rendered by app.js -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Cute Mascot Toast Notification -->
+  <div class="cute-toast" id="cuteToast" role="status" aria-live="polite">
+    <img src="assets/mascot.jpg" alt="" class="toast-avatar" />
+    <div class="toast-text" id="cuteToastText">Đã lưu tiến độ!</div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
